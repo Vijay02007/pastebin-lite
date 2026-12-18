@@ -4,8 +4,6 @@ A lightweight, unlisted text-sharing application built with Next.js App Router, 
 
 Create text pastes, share them using unique links, and control how long they remain available through expiration times and view limits.
 
-**Live Demo:** https://pastebin-lite-gold.vercel.app/  
-**GitHub Repository:** https://github.com/Anjali-27066/pastebin-lite
 
 ## Features
 
