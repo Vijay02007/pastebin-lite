@@ -41,7 +41,7 @@ Create text pastes, share them using unique links, and control how long they rem
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Anjali-27066/pastebin-lite.git
+git clone https://github.com/Vijay02007/pastebin-lite.git
 cd pastebin-lite
 ```
 
